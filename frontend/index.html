@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>AI Career Guidance</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= HEADER ================= -->
+<div class="header">
+  <h1>AI Career Guidance</h1>
+  <p class="tagline">
+    Empowering students with intelligent career decisions through AI-driven guidance and personalized job insights.
+  </p>
+</div>
+
+<!-- ================= STUDENT DETAILS ================= -->
+<div class="card">
+  <h2>Student Details</h2>
+
+  <input id="name" placeholder="Full Name">
+  <input id="role" placeholder="Target Role">
+  <input id="education" placeholder="Education">
+  <input id="experience" placeholder="Experience">
+  <input id="location" placeholder="Preferred Location">
+  <input id="skills" placeholder="Skills (comma separated)">
+</div>
+
+<!-- ================= FEATURES ================= -->
+<div class="card">
+  <h2>Career Tools</h2>
+
+  <div class="buttons">
+    <button onclick="generateResume()">Generate Resume</button>
+    <button onclick="generateInterview()">Interview Questions</button>
+    <button onclick="searchJobs()">Jobs Found</button>
+  </div>
+
+  <div class="result-section">
+    <h3>Resume</h3>
+    <pre id="resumeResult"></pre>
+  </div>
+
+  <div class="result-section">
+    <h3>Interview Questions</h3>
+    <pre id="interviewResult"></pre>
+  </div>
+
+  <div class="result-section">
+    <h3>Jobs Found</h3>
+    <div id="jobsResult"></div>
+  </div>
+</div>
+
+<!-- ================= FLOATING CHAT ================= -->
+<div class="chat-icon" onclick="toggleChat()">
+  💬
+</div>
+
+<div id="chatWindow" class="chat-window hidden">
+  <div class="chat-header">Job Query</div>
+  <div id="chatBox" class="chat-box"></div>
+  <div class="chat-input">
+    <input id="chatInput" placeholder="Ask about jobs...">
+    <button onclick="sendMessage()">Send</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
